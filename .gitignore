@@ -33,3 +33,6 @@ megalinter-reports/
 
 # other
 claude.sh
+
+# build output
+site/
