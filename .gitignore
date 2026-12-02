@@ -27,3 +27,12 @@
 
 ### MegaLinter reports ###
 megalinter-reports/
+
+# env files
+.env
+
+# other
+claude.sh
+
+# build output
+site/

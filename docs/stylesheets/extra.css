@@ -1,0 +1,79 @@
+/* Palette: warm paper + ink black, red accent (light), amber accent (dark), teal secondary */
+:root {
+  --ink: #111214;
+  --teal: #007079;
+  --md-text-font: "Ubuntu";
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--ink);
+  --md-primary-fg-color--light: #2a2c30;
+  --md-primary-fg-color--dark: #000;
+  --md-primary-bg-color: #f6f3ee;
+  --md-accent-fg-color: #e64444;
+  --md-typeset-a-color: #c62f2f;
+  --md-default-bg-color: #f6f3ee;
+  --md-default-fg-color: #1d1f23;
+  --md-code-bg-color: #ebe6dd;
+  --md-footer-bg-color: var(--ink);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 220;
+  --md-primary-fg-color: var(--ink);
+  --md-primary-fg-color--light: #1d1f23;
+  --md-primary-fg-color--dark: #000;
+  --md-accent-fg-color: #fad76d;
+  --md-typeset-a-color: #ffa929;
+  --md-default-bg-color: #1a1c20;
+  --md-code-bg-color: #23262b;
+  --md-footer-bg-color: var(--ink);
+}
+
+.md-header,
+.md-tabs {
+  background-color: var(--ink);
+  border-bottom: 2px solid var(--md-typeset-a-color);
+}
+
+.md-typeset h1 {
+  color: var(--md-typeset-a-color);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  letter-spacing: -0.01em;
+}
+
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.5rem;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--md-typeset-a-color);
+  box-shadow: 0 4px 18px color-mix(in srgb, var(--md-typeset-a-color) 25%, transparent);
+}
+
+.md-typeset code {
+  border-radius: 0.25rem;
+}
+
+.md-typeset img {
+  border-radius: 0.4rem;
+}
+
+.md-tag {
+  background-color: color-mix(in srgb, var(--teal) 18%, transparent);
+  color: var(--md-default-fg-color);
+}
+
+.twitter {
+  color: #1da1f2;
+}

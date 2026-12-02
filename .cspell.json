@@ -11,14 +11,14 @@
         "report",
         "**/.sh",
         "**/.bicep",
-        "./mkdocs.yml"
+        "./zensical.toml"
     ],
     "words": [
         "Appcleaner",
         "Exposé",
         "fontawesome",
         "Minimise",
-        "mkdocs",
+        "zensical",
         "ncdu",
         "neofetch",
         "tldr",
