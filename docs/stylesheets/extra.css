@@ -5,7 +5,7 @@
   --md-text-font: "Ubuntu";
 }
 
-[data-md-color-scheme="default"] {
+body[data-md-color-scheme="default"][data-md-color-primary][data-md-color-accent] {
   --md-primary-fg-color: var(--ink);
   --md-primary-fg-color--light: #2a2c30;
   --md-primary-fg-color--dark: #000;
@@ -18,8 +18,8 @@
   --md-footer-bg-color: var(--ink);
 }
 
-[data-md-color-scheme="slate"] {
-  --md-hue: 220;
+body[data-md-color-scheme="slate"][data-md-color-primary][data-md-color-accent] {
+  --md-hue: 35;
   --md-primary-fg-color: var(--ink);
   --md-primary-fg-color--light: #1d1f23;
   --md-primary-fg-color--dark: #000;
@@ -33,7 +33,13 @@
 .md-header,
 .md-tabs {
   background-color: var(--ink);
-  border-bottom: 2px solid var(--md-typeset-a-color);
+  color: #f6f3ee;
+  box-shadow: none;
+}
+
+.md-header__title,
+body[data-md-color-scheme] .md-header__title {
+  color: #f6f3ee;
 }
 
 .md-typeset h1 {
@@ -76,4 +82,8 @@
 
 .twitter {
   color: #1da1f2;
+}
+
+.md-tabs__item--active {
+  border-bottom-color: currentcolor;
 }
